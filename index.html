@@ -758,6 +758,22 @@ body:has(#vwin:not(.hidden)) #toast,body:has(#dshop-screen:not(.hidden)) #toast{
 #trailrow::-webkit-scrollbar{display:none}
 .tsw{flex:0 0 auto;width:24px;height:24px;border-radius:50%;border:2px solid rgba(255,255,255,.55);padding:0;color:#fff;font-size:13px;line-height:1;font-family:inherit}
 .tsw.on{border-color:#5dff9a;box-shadow:0 0 0 2px #5dff9a,0 0 8px #5dff9a;transform:scale(1.08)}
+/* p10: clean Slime Ball HUD + victory stage */
+#vmid{visibility:hidden}
+#vhud .vteam.srv b::after{content:none}
+#vhud .vteam b{font-size:12px;letter-spacing:.08em}
+#vvic{position:fixed;inset:0;pointer-events:none;z-index:8}
+#vvic.hidden{display:none}
+.vsrup{position:absolute;left:0;top:0;display:flex;flex-direction:column;align-items:center;gap:1px;font-weight:900;background:rgba(20,8,32,.62);border:2px solid rgba(255,255,255,.75);border-radius:12px;padding:3px 10px;white-space:nowrap;text-shadow:0 2px 0 #000}
+.vsrup.me{border-color:#ffd36a}
+.vsrup b{font-size:10px;letter-spacing:.08em}
+.vsrup .n{font-size:20px;display:flex;align-items:center;gap:4px}
+.vsrup .d{font-size:10px;color:#7dff9a}
+#vwin.vicmode{justify-content:flex-end;background:linear-gradient(to top,rgba(8,12,20,.82) 0,rgba(8,12,20,.55) 46%,rgba(8,12,20,0) 66%);padding-bottom:calc(8px + var(--sb,0px))}
+#vwin.vicmode h1{font-size:26px;margin:0}
+#vwin.vicmode h2{font-size:12px;margin:0 0 2px}
+#vwin.vicmode #vlineup{margin:2px 0 4px;transform:scale(.82);transform-origin:center bottom}
+#vwin.vicmode .pbrow{margin-top:2px}
 </style>
 </head>
 <body>
